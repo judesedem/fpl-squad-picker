@@ -2,6 +2,9 @@
 
 Picks a Fantasy Premier League squad and captain within budget using mixed-integer linear programming.
 
+This tool is meant to aid your decisions, not replace human intuition, which isn't easily
+replaceable. Use its numbers as one input and make the final call yourself.
+
 ## Setup
 
 ```bash
@@ -17,6 +20,15 @@ python3 pick_squad.py        # or: python3 pick_squad.py 17
 ```
 
 With no gameweek given, the next one is used.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python3 -m pytest
+```
+
+The tests use synthetic data and need no network access.
 
 ## Model
 
